@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MarvelComicsARP/MarvelComicsARP.csproj" />
+  <Project Path="TestingMarvelComicsARP/TestingMarvelComicsARP.csproj" />
+</Solution>
